@@ -138,14 +138,14 @@
                 return;
             }
 
-            // Show loading state
+
             resultBox.className = 'loading';
             resultBox.innerHTML = `⏳ Scanning link securely...`;
             resultBox.style.display = 'block';
 
             try {
-                // Send POST request to Python Flask Backend
-                const response = await fetch('[https://senalridmila.pythonanywhere.com/check-url](https://senalridmila.pythonanywhere.com/check-url)', {
+
+                const response = await fetch('https://senalridmila.pythonanywhere.com/check-url', {
                     method: 'POST',
                     headers: { 'Content-Type': 'application/json' },
                     body: JSON.stringify({ url: url })
